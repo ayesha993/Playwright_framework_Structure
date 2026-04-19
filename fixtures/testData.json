@@ -1,0 +1,55 @@
+{
+  "searchKeywords": ["JavaScript", "TypeScript", "Playwright", "Testing", "Automation"],
+  "urls": {
+    "Dev": "https://example.com",
+    "Staging": "https://example.com/login",
+    "Prod": "https://example.com/dashboard",
+    "QA": "https://playwright.dev"
+  },
+  "validUsers": [
+    {
+      "email": "test@example.com",
+      "password": "TestPassword123!",
+      "name": "Test User"
+    },
+    {
+      "email": "admin@example.com",
+      "password": "AdminPassword123!",
+      "name": "Admin User"
+    }
+  ],
+  "invalidCredentials": [
+    {
+      "email": "wrong@example.com",
+      "password": "WrongPassword"
+    },
+    {
+      "email": "nonexistent@example.com",
+      "password": "Random123!"
+    }
+  ],
+  "products": [
+    {
+      "name": "Laptop",
+      "price": 999.99,
+      "category": "Electronics"
+    },
+    {
+      "name": "Mouse",
+      "price": 29.99,
+      "category": "Accessories"
+    },
+    {
+      "name": "Keyboard",
+      "price": 79.99,
+      "category": "Accessories"
+    }
+  ],
+  "testMessages": {
+    "successLogin": "Login successful",
+    "errorLogin": "Invalid credentials",
+    "successSearch": "Search results found",
+    "noResults": "No results found",
+    "errorNetwork": "Network error occurred"
+  }
+}
